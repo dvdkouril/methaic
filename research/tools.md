@@ -27,6 +27,9 @@
   R scripting; static plots.
   - [github](https://github.com/shians/NanoMethViz)
 
+found:
+- pycoMetch: <https://github.com/PMBio/pycometh>
+
 ## Querying and statistics
 
 - **modkit**: ONT CLI; makes bedMethyl, region summaries, DMRs.

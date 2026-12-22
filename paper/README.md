@@ -1,0 +1,61 @@
+# Methaic: paper
+
+## Introduction
+
+Biological motivation:
+- not only about generating static plots, but interactive exploration during
+  hypothesis generation
+- methylation data has information per each base, making it really
+  fine-grained, and difficult to explore at scale.
+- a common bottleneck: defining regions on which the analysis should be done
+
+Leveraging modern visualization:
+- multiscale genomics data visualization is not as "solved" as it might seem:
+    - BAM data: only shown when you're zoomed in
+    - automated aggregation mostly implemented for bigwig (continous genomic
+      signals)
+- genomics file formats used to store methylation data are in a dataframe
+  shape, therefore we should be able to use recent advancements to our
+  advantange
+- Mosaic: architecture that coordinates interactions across multiple views as
+  SQL queries and accelerates the data fetching from a database
+
+The gap:
+- other tools provide ways to visualize methylation data; few (if any) focus on
+  exploration and interaction
+- even if there's interaction, the tools provide only a single continous region
+  selection
+
+Contributions:
+- Methaic: a tool for interactive exploratory visualization of nanopore
+  methylation data
+
+## Related Work
+
+### Comparison with existing tools
+
+- IGV
+- methplotlib
+- methylartist
+- modbamtools
+- NanoMethViz
+- pycoMetch
+
+## Method
+
+Our work is based on several key insights:
+- methylation data are most often stored in two formats, both fitting into the
+  "dataframe" shape
+
+### Types of queries
+- coverage: how many rows of the bam file are overlapping for a genomic
+  position
+
+### How does Mosaic fit here?
+
+
+## Usage scenarios
+
+### Use case 1: TODO
+
+### Use case 2: TODO
