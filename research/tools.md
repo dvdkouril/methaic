@@ -28,7 +28,8 @@
   - [github](https://github.com/shians/NanoMethViz)
 
 found:
-- pycoMetch: <https://github.com/PMBio/pycometh>
+- pycoMeth: <https://github.com/PMBio/pycometh>
+- modPhred: <https://github.com/novoalab/modPhred> (deprecated)
 
 ## Querying and statistics
 

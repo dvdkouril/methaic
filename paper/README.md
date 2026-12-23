@@ -8,6 +8,13 @@ Biological motivation:
 - methylation data has information per each base, making it really
   fine-grained, and difficult to explore at scale.
 - a common bottleneck: defining regions on which the analysis should be done
+- a universal tension in genomics visualization: linking genomic data values
+  with their positions on the large data space of genomic coordinates
+
+Our proposal is that we can leverage modern visualization infrastructure for
+exploring methylation data. We're after both efficiency (more responsive
+visualizations even on large data) and more expressive ways to link multiple
+data views.
 
 Leveraging modern visualization:
 - multiscale genomics data visualization is not as "solved" as it might seem:
