@@ -48,6 +48,12 @@ Contributions:
 - NanoMethViz
 - pycoMetch
 
+Generally, the existing tools have some combination of the following limitations:
+- showing multiple samples, but only a single locus
+- based on dashboarding libraries (R-Shiny etc.), therefore lacking in
+  performance
+- 
+
 ## Method
 
 Our work is based on several key insights:

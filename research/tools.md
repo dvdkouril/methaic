@@ -30,6 +30,7 @@
 found:
 - pycoMeth: <https://github.com/PMBio/pycometh>
 - modPhred: <https://github.com/novoalab/modPhred> (deprecated)
+- methylr: <https://github.com/JD2112/methylr>
 
 ## Querying and statistics
 
