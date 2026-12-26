@@ -19,8 +19,10 @@ other factors that skew your analysis. Currently, it's not easy to specify the
 genomic ranges of interest, as well as interactively explore the methylation
 data to drive hypotheses about which regions might be worth exploring (loop).
 
-## visualization novelties
+## visualization novelties (hypothetical)
 
 - ability to explore very distant regions of the genome on a low level
 - interactive visualization of methylation data across whole genome (existing
   tools mostly scoped down and static)
+- a unique tool that allows to explore big files (e.g., ~90 GB modBam file)
+  without prior pre-filtering
