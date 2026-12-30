@@ -44,6 +44,8 @@ Second gap: read-level data across zoom levels.
   - query: DuckDB over Parquet (local or S3)
   - linking views: Mosaic; Selections are SQL predicates
   - genome view rendering: TypeScript + WebGPU, later wrapped in anywidget
+- **First milestone**: Mosaic MVP over the full HG004 modBAM, linking genome
+  and value views in both directions; plan in [mvp](mvp.md).
 
 ## open questions
 
@@ -52,6 +54,25 @@ Second gap: read-level data across zoom levels.
 - Which 2–3 real biological questions does this need to answer?
 - What should zoomed-out read data look like (see [gap](#gap))?
 - Read order: packed by position now; by haplotype or methylation instead?
+
+## methylation basics
+
+- DNA is a text of A, C, G, T; methylation is a chemical tag on a letter,
+  mostly used by cells to switch genes off
+- in human DNA the tag sits almost only on the C of a "CG" pair (a CpG,
+  ~28M in the genome); that's why our data is one row per CpG
+  - exceptions: non-CpG methylation in neurons and stem cells, CHG/CHH in
+    plants, 6mA (methylated A) in bacteria; G and T aren't tagged
+- each CpG is read by many reads: coverage = how many saw it, % modified =
+  share of them that were tagged
+- mod types (`name` column in bedMethyl):
+  - `m` 5mC: methyl (CH₃) on position 5 of C, the classic silencing mark
+  - `h` 5hmC: 5mC oxidized (CH₂OH) by TET enzymes; a step toward removing
+    the mark, and a stable mark in brain and stem cells, low in blood
+  - `a` 6mA: in human data probably mostly false calls; leave out
+- why nanopore: it reads the tags directly on long single molecules, tells
+  5mC from 5hmC (bisulfite can't), and keeps which tags sit on the same
+  molecule
 
 ## file formats
 
